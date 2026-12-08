@@ -1,0 +1,82 @@
+[
+  {
+    "title": "EU-Germany Joint Action on Jobs, Migration and Development in Ghana (JMD)",
+    "client": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ)",
+    "location": "Ghana",
+    "category": "Construction Supervision",
+    "status": "ongoing",
+    "year": "2025",
+    "summary": "",
+    "logo": "images/logos/giz.svg"
+  },
+  {
+    "title": "Renovation of the Flow Laboratory",
+    "client": "Ghana Standards Authority",
+    "location": "Ghana",
+    "category": "Laboratory",
+    "status": "ongoing",
+    "year": "2026",
+    "summary": "",
+    "logo": "images/logos/gsa.png"
+  },
+  {
+    "title": "Renovation & Furnishing of Expertise France Offices, Tamale",
+    "client": "Expertise France",
+    "location": "Tamale, Ghana",
+    "category": "Offices",
+    "status": "completed",
+    "year": "2026",
+    "summary": "",
+    "logo": "images/logos/expertise-france.jpg"
+  },
+  {
+    "title": "Detailed Design & Construction Supervision — Floating Pontoons",
+    "client": "Food and Agriculture Organization (FAO)",
+    "location": "Banjul, Bintang & Kartong Fish Landing Sites, The Gambia",
+    "category": "Marine Infrastructure",
+    "status": "ongoing",
+    "year": "2026",
+    "summary": "",
+    "logo": "images/logos/fao.svg"
+  },
+  {
+    "title": "Construction Works at Nsawam Maximum Prison",
+    "client": "United Nations Development Programme (UNDP)",
+    "location": "Nsawam, Eastern Region, Ghana",
+    "category": "Institutional",
+    "status": "completed",
+    "year": "2025",
+    "summary": "",
+    "logo": "images/logos/undp.svg"
+  },
+  {
+    "title": "Refurbishment of the Office Lactation Room, Accra Office",
+    "client": "Fairtrade Africa",
+    "location": "Accra, Ghana",
+    "category": "Offices",
+    "status": "completed",
+    "year": "2025",
+    "summary": "",
+    "logo": "images/logos/fairtrade-africa.png"
+  },
+  {
+    "title": "Rehabilitation of the Official Residence of the Deputy Managing Director (Operations)",
+    "client": "GCB Bank PLC",
+    "location": "Airport Residential Area, Accra, Ghana",
+    "category": "Residential",
+    "status": "completed",
+    "year": "2025",
+    "summary": "",
+    "logo": "images/logos/gcb-bank.png"
+  },
+  {
+    "title": "Rehabilitation of Bungalows",
+    "client": "Ghana Civil Aviation Authority",
+    "location": "Nkawtanang, Ghana",
+    "category": "Residential",
+    "status": "awarded",
+    "year": "",
+    "summary": "",
+    "logo": "images/logos/gcaa.jpg"
+  }
+]
